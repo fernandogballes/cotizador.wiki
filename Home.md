@@ -18,7 +18,7 @@ Una vez el programa esta funcionando y se ha introducido la url correcta se most
 ![inicio](https://github.com/fernandogballes/cotizador/assets/91546966/f6b2c9d1-cfb3-4416-93a7-b58084b5e693)
 
 Tras pulsar el botón de log in el usuario podrá iniciar sesión o registrarse. Si es la primera vez ejecutando el programa se deberá registrar
-![inicio](https://github.com/fernandogballes/cotizador/assets/91546966/cc2462bb-4b9c-4b28-9d26-3a386cf9a26e)
+![Login](https://github.com/fernandogballes/cotizador/assets/91546966/c64731b3-b704-4be9-8d88-b2c0aac7cfd3)
 ![register](https://github.com/fernandogballes/cotizador/assets/91546966/d5546fb0-88d0-4c86-8176-a928d56ad762)
 
 Una vez la sesión ha sido iniciada, se mostrar el menú de la aplicación donde podremos elegir entre las dos principales opciones.
