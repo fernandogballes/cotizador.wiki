@@ -1,3 +1,4 @@
+# Sistema inteligente para la ayuda a la decisión en la cotización de seguros de responsabilidad civil en construcción
 ## Manual de usuario
 ### Instalación y uso de la aplicación
 Para usar el sistema es necesario contar con Docker instalado, puede descargarse en el siguiente enlace: [instalar Docker](https://www.docker.com/products/docker-desktop/). 
