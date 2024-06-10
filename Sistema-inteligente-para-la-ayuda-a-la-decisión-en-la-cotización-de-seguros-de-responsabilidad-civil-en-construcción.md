@@ -9,9 +9,7 @@ Se comienza con la creación de las imágenes, creación de la base de datos ins
 
 `http://localhost:3000`
 
-Con estos pasos el sistema ya esta listo para funcionar!
-
-Una vez se quiera dejar de usar el sistema se debe ejecutar el siguiente comando:
+Con estos pasos el sistema ya esta listo para funcionar! Una vez se quiera dejar de usar el sistema se debe ejecutar el siguiente comando:
 
 `docker stop $(docker ps -a -q)`
 
@@ -39,8 +37,16 @@ Una vez decidido como se desea ejecutar se debe escribir el siguiente comando:
 En la consola se mostraran varios mensajes con los que poder seguir la ejecución del programa, y se nos pedirá guardar el modelo en caso de que los resultados cumplan con las expectativas.
 
 ## Inserción de nuevas actividades
-En caso de que el experto (o el usuario) decida insertar nuevas actividades en el sistema, se debe abrir el excel que se encuentra se debe ejecutar el siguiente comando:
+En caso de que el experto (o el usuario) decida insertar nuevas actividades en el sistema, se debe abrir el excel que se encuentra en la ruta `Sistema\bbdd\data\Mantenimiento\actividades_coberturas_actual.xlsx` y modificarlo. También se puede hacer de la siguiente forma, se debe ejecutar el siguiente comando:
 
 `python 'Sistema/bbdd/code/NewActivities.py'`
 
-Se desplegara un menú y se debe seleccionar la segunda opción
+Se desplegara un menú y se debe seleccionar la primera opción, esto nos actualizara el excel anteriormente comentado con las actividades y coberturas, ya que estas pueden haber sido modificadas. Una vez añadidas o modificadas las actividades y coberturas, se debe ejecutar los siguientes comandos:
+
+`docker stop $(docker ps -a -q)`
+
+`docker compose down -v`
+
+`docker-compose up --build`
+
+Tras esto el programa se estará reiniciando, por lo que es necesario esperar nuevamente a que se creen las imagines se levanten los contenedores y se instalen todas las dependencias necesarias. Una vez finalizado se podrá acceder a la url `http://localhost:3000` y usar `docker stop $(docker ps -a -q)` cuando se desee parar el sistema.
