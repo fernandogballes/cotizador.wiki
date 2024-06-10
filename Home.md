@@ -15,7 +15,7 @@ Con estos pasos el sistema ya esta listo para funcionar! Una vez se quiera dejar
 `docker stop $(docker ps -a -q)`
 
 
-## Creación de una nueva clusterizacion y algoritmo de predicción
+### Creación de una nueva clusterizacion y algoritmo de predicción
 Una vez clonado o descargado el repositorio y situado en el directorio raíz del programa se debe ejecutar los siguientes comandos:
 
 `python -m venv venv`
