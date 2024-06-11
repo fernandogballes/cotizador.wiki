@@ -9,9 +9,7 @@ Se comienza con la creación de las imágenes, creación de la base de datos ins
 
 `http://localhost:3000`
 
-Con estos pasos el sistema ya esta listo para funcionar! Una vez se quiera dejar de usar el sistema se debe ejecutar el siguiente comando:
-
-`docker stop $(docker ps -a -q)`
+Con estos pasos el sistema ya esta listo para funcionar! Una vez se quiera dejar de usar el sistema se debe parar la ejecucion usando CTRL + C o usando la aplicación de docker y parando los contenedores.
 
 ## Manual de usuario
 Una vez el programa esta funcionando y se ha introducido la url correcta se mostrar la siguiente ventada con el inicio de la aplicación
@@ -63,8 +61,6 @@ En caso de que el experto (o el usuario) decida insertar nuevas actividades en e
 `python 'Sistema/bbdd/code/NewActivities.py'`
 
 Se desplegara un menú y se debe seleccionar la primera opción, esto nos actualizara el excel anteriormente comentado con las actividades y coberturas, ya que estas pueden haber sido modificadas. Una vez añadidas o modificadas las actividades y coberturas, se debe ejecutar los siguientes comandos:
-
-`docker stop $(docker ps -a -q)`
 
 `docker compose down -v`
 
