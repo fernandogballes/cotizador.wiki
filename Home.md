@@ -66,4 +66,4 @@ Se desplegara un menú y se debe seleccionar la primera opción, esto nos actual
 
 `docker-compose up --build`
 
-Tras esto el programa se estará reiniciando, por lo que es necesario esperar nuevamente a que se creen las imagines se levanten los contenedores y se instalen todas las dependencias necesarias. Una vez finalizado se podrá acceder a la url `http://localhost:3000` y usar `docker stop $(docker ps -a -q)` cuando se desee parar el sistema.
+Tras esto el programa se estará reiniciando, por lo que es necesario esperar nuevamente a que se creen las imagines se levanten los contenedores y se instalen todas las dependencias necesarias. Una vez finalizado se podrá acceder a la url `http://localhost:3000`.
